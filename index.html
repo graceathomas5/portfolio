@@ -63,6 +63,10 @@
   .card p { margin: 0; color: var(--muted); font-size: 16px; }
   .card .go { margin-top: auto; padding-top: 18px; color: var(--link); font-size: 15px; font-weight: 500; }
 
+  .caveat { display: flex; gap: 10px; align-items: baseline; background: #f4f4f2; border-radius: 8px; padding: 14px 18px; margin: -8px 0 28px; color: var(--muted); font-size: 16px; }
+  .caveat .lock { flex: none; position: relative; top: 1px; }
+  .card .go { display: inline-flex; align-items: center; gap: 6px; }
+  .card.locked .go { color: var(--muted); }
   .cliplist { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
   .cliplist li { display: grid; grid-template-columns: 170px 1fr 130px; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
   .cliplist .o { color: var(--muted); font-size: 15px; }
@@ -93,7 +97,6 @@
     <a class="mark" href="#top">Grace Thomas</a>
     <nav aria-label="Sections">
       <a href="#work">Featured work</a>
-      <a href="#clips">Clips</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -114,45 +117,73 @@
 
     <section id="work" aria-labelledby="work-h">
       <h2 id="work-h">Featured work</h2>
+      <p class="caveat"><svg class="lock" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.6 0h4.8V5a2.4 2.4 0 1 0-4.8 0v2Z"/></svg><span>Some of the following clips are password protected as they include additional data elements not published by the original outlet. Please <a href="mailto:grace.al.thomas@gmail.com">reach out to Grace</a> for the password.</span></p>
       <div class="grid">
-        <a class="card" href="https://www.forbes.com/sites/gracethomas/2025/03/14/heres-how-much-american-billionaires-have-lost-since-trumps-inauguration/">
-          <p class="outlet">Forbes, March 2025</p>
-          <h3>How much American billionaires have lost since Trump's inauguration</h3>
-          <p>Tariff uncertainty and a falling market erased $415 billion from U.S. billionaire wealth in eight weeks.</p>
-          <span class="go">Read the story</span>
+        <a class="card locked" href="clips/nbc-economy-makeup-movies/">
+          <p class="outlet">NBC News, Aug. 2026</p>
+          <h3>Americans fight economic gloom with makeup and movie tickets</h3>
+          <span class="go"><svg class="lock" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.6 0h4.8V5a2.4 2.4 0 1 0-4.8 0v2Z"/></svg> Password protected</span>
         </a>
-        <a class="card" href="https://www.nbcnews.com/business/real-estate/homeownership-losing-edge-americas-top-wealth-builder-rcna589532">
+        <a class="card locked" href="clips/nbc-homeownership-wealth/">
           <p class="outlet">NBC News, July 2026</p>
-          <h3>Homeownership is losing its edge as America's most reliable wealth builder</h3>
+          <h3>Homeownership is losing its edge as America&#8217;s most reliable wealth builder</h3>
           <p>Inflation has outpaced home values for a full year, and stocks now drive more household wealth than real estate.</p>
-          <span class="go">Read the story</span>
+          <span class="go"><svg class="lock" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.6 0h4.8V5a2.4 2.4 0 1 0-4.8 0v2Z"/></svg> Password protected</span>
         </a>
-        <a class="card" href="https://www.cityandstateny.com/policy/2026/03/mr-mayor-i-would-choose-you-adversary-any-day-week-some-council-members-are-readying-latest-rental-voucher-fight/412191/">
-          <p class="outlet">City &amp; State New York, March 2026</p>
-          <h3>Some Council members are readying for the latest rental voucher fight</h3>
-          <p>Advocates and budget watchdogs clash over CityFHEPS, a voucher program that has tripled in cost in three years.</p>
-          <span class="go">Read the story</span>
+        <a class="card locked" href="clips/nbc-whey-protein-cheese/">
+          <p class="outlet">NBC News, July 2026</p>
+          <h3>America&#8217;s obsession with whey protein has a delicious consequence: more cheese</h3>
+          <span class="go"><svg class="lock" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.6 0h4.8V5a2.4 2.4 0 1 0-4.8 0v2Z"/></svg> Password protected</span>
         </a>
-        <a class="card" href="https://www.nbcnews.com/tech/tech-news/kalshi-looks-expand-contracts-related-air-travel-delays-rcna587702">
+        <a class="card locked" href="clips/nbc-cyclospora-trust/">
+          <p class="outlet">NBC News, July 2026</p>
+          <h3>How the cyclospora lettuce outbreak sparked a massive consumer trust crisis</h3>
+          <span class="go"><svg class="lock" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.6 0h4.8V5a2.4 2.4 0 1 0-4.8 0v2Z"/></svg> Password protected</span>
+        </a>
+        <a class="card locked" href="clips/nbc-kalshi-flight-delays/">
           <p class="outlet">NBC News, July 2026</p>
           <h3>Kalshi looks to expand contracts related to air travel delays</h3>
           <p>The prediction market filed to let traders bet on flight cancellations, raising questions about insider trading.</p>
-          <span class="go">Read the story</span>
+          <span class="go"><svg class="lock" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.6 0h4.8V5a2.4 2.4 0 1 0-4.8 0v2Z"/></svg> Password protected</span>
+        </a>
+        <a class="card locked" href="clips/nbc-glp1-cost/">
+          <p class="outlet">NBC News, July 2026</p>
+          <h3>New research aims to get closer to settling the debate over whether GLP-1s are worth the cost</h3>
+          <span class="go"><svg class="lock" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.6 0h4.8V5a2.4 2.4 0 1 0-4.8 0v2Z"/></svg> Password protected</span>
+        </a>
+        <a class="card" href="https://www.cityandstateny.com/policy/2026/04/nyc-councils-preliminary-budget-response-doesnt-include-cityfheps-expansion-its-priorities/412573/">
+          <p class="outlet">City &amp; State New York, Apr. 2026</p>
+          <h3>NYC Council&#8217;s preliminary budget response doesn&#8217;t include CityFHEPS expansion in its priorities</h3>
+          <span class="go">Read the story &rarr;</span>
+        </a>
+        <a class="card" href="https://www.cityandstateny.com/policy/2026/03/mr-mayor-i-would-choose-you-adversary-any-day-week-some-council-members-are-readying-latest-rental-voucher-fight/412191/">
+          <p class="outlet">City &amp; State New York, Mar. 2026</p>
+          <h3>Some Council members are readying for the latest rental voucher fight</h3>
+          <p>Advocates and budget watchdogs clash over CityFHEPS, a voucher program that has tripled in cost in three years.</p>
+          <span class="go">Read the story &rarr;</span>
+        </a>
+        <a class="card" href="https://www.cityandstateny.com/politics/2026/02/only-12-alex-bores-donations-come-ny-12/411515/">
+          <p class="outlet">City &amp; State New York, Feb. 2026</p>
+          <h3>Only 12% of Alex Bores&#8217; donations come from NY-12</h3>
+          <span class="go">Read the story &rarr;</span>
+        </a>
+        <a class="card locked" href="clips/cityandstate-protected/">
+          <p class="outlet">City &amp; State New York, Date TBD</p>
+          <h3>City &amp; State story (title coming soon)</h3>
+          <span class="go"><svg class="lock" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.6 0h4.8V5a2.4 2.4 0 1 0-4.8 0v2Z"/></svg> Password protected</span>
+        </a>
+        <a class="card locked" href="clips/forbes-billionaires-got-rich/">
+          <p class="outlet">Forbes, Apr. 2025</p>
+          <h3>How the world&#8217;s billionaires got so rich</h3>
+          <span class="go"><svg class="lock" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.6 0h4.8V5a2.4 2.4 0 1 0-4.8 0v2Z"/></svg> Password protected</span>
+        </a>
+        <a class="card locked" href="clips/forbes-billionaires-lost-trump/">
+          <p class="outlet">Forbes, Mar. 2025</p>
+          <h3>How much American billionaires have lost since Trump&#8217;s inauguration</h3>
+          <p>Tariff uncertainty and a falling market erased $415 billion from U.S. billionaire wealth in eight weeks.</p>
+          <span class="go"><svg class="lock" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.6 0h4.8V5a2.4 2.4 0 1 0-4.8 0v2Z"/></svg> Password protected</span>
         </a>
       </div>
-    </section>
-
-    <section id="clips" aria-labelledby="clips-h">
-      <h2 id="clips-h">Selected clips</h2>
-      <ul class="cliplist">
-        <li><span class="o">NBC News</span><a href="https://www.nbcnews.com/business/consumer/economy-lipstick-movies-treats-pets-rcna590668">Americans fight economic gloom with makeup and movie tickets</a><span class="d">Aug. 2026</span></li>
-        <li><span class="o">NBC News</span><a href="https://www.nbcnews.com/business/consumer/americas-obsession-whey-protein-leading-cheese-rcna588939">America's obsession with whey protein has a delicious consequence: more cheese</a><span class="d">July 2026</span></li>
-        <li><span class="o">NBC News</span><a href="https://www.nbcnews.com/business/consumer/glp-1-cost-benefit-new-research-rcna351849">New research aims to get closer to settling the debate over whether GLP-1s are worth the cost</a><span class="d">July 2026</span></li>
-        <li><span class="o">NBC News</span><a href="https://www.nbcnews.com/business/consumer/cyclospora-trust-crisis-taco-bell-taylor-farms-rcna588817">How the cyclospora lettuce outbreak sparked a massive consumer trust crisis</a><span class="d">July 2026</span></li>
-        <li><span class="o">City &amp; State</span><a href="https://www.cityandstateny.com/policy/2026/04/nyc-councils-preliminary-budget-response-doesnt-include-cityfheps-expansion-its-priorities/412573/">NYC Council's preliminary budget response doesn't include CityFHEPS expansion in its priorities</a><span class="d">Apr. 2026</span></li>
-        <li><span class="o">City &amp; State</span><a href="https://www.cityandstateny.com/politics/2026/02/only-12-alex-bores-donations-come-ny-12/411515/">Only 12% of Alex Bores' donations come from NY-12</a><span class="d">Feb. 2026</span></li>
-        <li><span class="o">Forbes</span><a href="https://www.forbes.com/sites/gracethomas/2025/04/03/how-the-worlds-billionaires-got-so-rich-2025/">How the world's billionaires got so rich</a><span class="d">Apr. 2025</span></li>
-      </ul>
     </section>
 
     <section id="contact" aria-labelledby="contact-h">
