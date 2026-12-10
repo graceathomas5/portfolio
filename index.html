@@ -34,17 +34,13 @@
 
   header.top { padding: 26px 0; display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
   header.top .mark { font-weight: 600; text-decoration: none; color: var(--ink); }
-  nav a { margin-left: 22px; color: var(--muted); text-decoration: none; font-size: 15px; }
-  nav a:hover { color: var(--ink); text-decoration: underline; }
 
   .hero { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 56px; align-items: center; padding: 56px 0 72px; }
   h1 { font-family: "Playfair Display", Georgia, serif; font-weight: 400; font-size: clamp(48px, 8vw, 88px); line-height: 1; letter-spacing: -.02em; margin: 0 0 20px; }
   h1 em { font-style: italic; }
   .role { font-size: 20px; font-weight: 500; margin: 0 0 12px; }
   .bio { max-width: 32em; color: var(--muted); margin: 0 0 28px; font-size: 18px; }
-  .btn { display: inline-block; background: var(--ink); color: var(--bg); padding: 12px 22px; border-radius: 999px; text-decoration: none; font-weight: 500; font-size: 16px; }
-  .btn:hover { opacity: .88; }
-  .loc { margin-left: 16px; color: var(--muted); font-size: 15px; }
+  .loc { color: var(--muted); font-size: 15px; }
 
   .photo { aspect-ratio: 4 / 5; border-radius: 8px; overflow: hidden; background: var(--surface); border: 1px solid var(--line); display: grid; place-items: center; position: relative; }
   .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; display: block; }
@@ -87,7 +83,6 @@
     .cliplist li { grid-template-columns: 1fr; gap: 2px; }
     .cliplist .d { text-align: left; }
     section { padding-top: 56px; }
-    nav a { margin-left: 14px; }
   }
 </style>
 </head>
@@ -95,10 +90,6 @@
 <div class="wrap">
   <header class="top">
     <a class="mark" href="#top">Grace Thomas</a>
-    <nav aria-label="Sections">
-      <a href="#work">Featured work</a>
-      <a href="#contact">Contact</a>
-    </nav>
   </header>
 
   <main id="top">
@@ -106,8 +97,8 @@
       <div>
         <h1>Grace <em>Thomas</em></h1>
         <p class="role">Business and policy journalist</p>
-        <p class="bio">I report on markets, business, and public policy in New York, and I like stories where the numbers explain the news. My work has appeared at NBC News, Forbes, and City &amp; State New York.</p>
-        <a class="btn" href="#work">View my work</a><span class="loc">New York, NY</span>
+        <p class="bio">I report on business, policy, and health, especially when I can use numbers to explain the news. My work has appeared at publications such as NBC News, Forbes, and City &amp; State.</p>
+        <span class="loc">New York, NY</span>
       </div>
       <div class="photo">
         <img src="grace-thomas-headshot.jpg" alt="Grace Thomas" width="665" height="1000">
@@ -115,13 +106,19 @@
     </div>
 
     <div class="skills" aria-label="Skills">
-      <span>Business reporting</span><span>Data analysis</span><span>Data visualization</span><span>Enterprise reporting</span><span>Breaking news</span>
+      <span>Business reporting</span><span>Data analysis and visualization</span><span>Investigative reporting</span><span>Breaking news</span>
     </div>
 
     <section id="work" aria-labelledby="work-h">
       <h2 id="work-h">Featured work</h2>
       <p class="caveat"><svg class="lock" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.6 0h4.8V5a2.4 2.4 0 1 0-4.8 0v2Z"/></svg><span>Some of the following clips are password protected as they include additional data elements not published by the original outlet. Please <a href="mailto:grace.al.thomas@gmail.com">reach out to Grace</a> for the password.</span></p>
       <div class="grid">
+        <a class="card" href="https://tsijournal.com/2026/12/07/vertiv-built-its-business-inside-the-data-center-now-its-buying-its-way-outside/">
+          <p class="outlet">Times Square Investment Journal, Dec. 2026</p>
+          <h3>Vertiv built its business inside the data center. Now it&#8217;s buying its way outside.</h3>
+          <p>For the last decade, Vertiv has quietly built a $15 billion business supplying the power and cooling equipment that keeps data centers running. Now, as the AI boom fuels an unprecedented race to build data centers, it&#8217;s moving quickly to expand.</p>
+          <span class="go">Read the story &rarr;</span>
+        </a>
         <a class="card locked" href="clips/nbc-economy-makeup-movies/">
           <p class="outlet">NBC News, Aug. 2026</p>
           <h3>Americans fight economic gloom with makeup and movie tickets</h3>
@@ -138,26 +135,16 @@
           <h3>America&#8217;s obsession with whey protein has a delicious consequence: more cheese</h3>
           <span class="go"><svg class="lock" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.6 0h4.8V5a2.4 2.4 0 1 0-4.8 0v2Z"/></svg> Password protected</span>
         </a>
-        <a class="card locked" href="clips/nbc-cyclospora-trust/">
-          <p class="outlet">NBC News, July 2026</p>
-          <h3>How the cyclospora lettuce outbreak sparked a massive consumer trust crisis</h3>
-          <span class="go"><svg class="lock" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.6 0h4.8V5a2.4 2.4 0 1 0-4.8 0v2Z"/></svg> Password protected</span>
-        </a>
-        <a class="card locked" href="clips/nbc-kalshi-flight-delays/">
-          <p class="outlet">NBC News, July 2026</p>
-          <h3>Kalshi looks to expand contracts related to air travel delays</h3>
-          <p>The prediction market filed to let traders bet on flight cancellations, raising questions about insider trading.</p>
-          <span class="go"><svg class="lock" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.6 0h4.8V5a2.4 2.4 0 1 0-4.8 0v2Z"/></svg> Password protected</span>
-        </a>
         <a class="card locked" href="clips/nbc-glp1-cost/">
           <p class="outlet">NBC News, July 2026</p>
           <h3>New research aims to get closer to settling the debate over whether GLP-1s are worth the cost</h3>
           <span class="go"><svg class="lock" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.6 0h4.8V5a2.4 2.4 0 1 0-4.8 0v2Z"/></svg> Password protected</span>
         </a>
-        <a class="card" href="https://www.cityandstateny.com/policy/2026/04/nyc-councils-preliminary-budget-response-doesnt-include-cityfheps-expansion-its-priorities/412573/">
-          <p class="outlet">City &amp; State New York, Apr. 2026</p>
-          <h3>NYC Council&#8217;s preliminary budget response doesn&#8217;t include CityFHEPS expansion in its priorities</h3>
-          <span class="go">Read the story &rarr;</span>
+        <a class="card locked" href="clips/daycare-repeat-violators/">
+          <p class="outlet">Independent project, May 2026</p>
+          <h3>Bronx-based child care centers dominate NYC&#8217;s repeat inspection violators</h3>
+          <p>The borough accounted for more than a third of the city&#8217;s chronic violators.</p>
+          <span class="go"><svg class="lock" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.6 0h4.8V5a2.4 2.4 0 1 0-4.8 0v2Z"/></svg> Password protected</span>
         </a>
         <a class="card" href="https://www.cityandstateny.com/policy/2026/03/mr-mayor-i-would-choose-you-adversary-any-day-week-some-council-members-are-readying-latest-rental-voucher-fight/412191/">
           <p class="outlet">City &amp; State New York, Mar. 2026</p>
@@ -170,10 +157,11 @@
           <h3>Only 12% of Alex Bores&#8217; donations come from NY-12</h3>
           <span class="go">Read the story &rarr;</span>
         </a>
-        <a class="card locked" href="clips/cityandstate-protected/">
-          <p class="outlet">City &amp; State New York, Date TBD</p>
-          <h3>City &amp; State story (title coming soon)</h3>
-          <span class="go"><svg class="lock" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.6 0h4.8V5a2.4 2.4 0 1 0-4.8 0v2Z"/></svg> Password protected</span>
+        <a class="card" href="https://graceathomas5.github.io/FlushingCreek/">
+          <p class="outlet">Independent project, Dec. 2025</p>
+          <h3>Flushing Creek, Flushed Away: Cleanup plan faces another setback</h3>
+          <p>The borough president wants changes to the city&#8217;s plan to chlorinate sewage overflows before they reach the creek.</p>
+          <span class="go">Read the story &rarr;</span>
         </a>
         <a class="card locked" href="clips/forbes-billionaires-got-rich/">
           <p class="outlet">Forbes, Apr. 2025</p>
