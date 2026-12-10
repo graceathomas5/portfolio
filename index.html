@@ -37,7 +37,7 @@
   nav a { margin-left: 22px; color: var(--muted); text-decoration: none; font-size: 15px; }
   nav a:hover { color: var(--ink); text-decoration: underline; }
 
-  .hero { display: grid; grid-template-columns: 1fr; gap: 0; align-items: center; padding: 56px 0 72px; }
+  .hero { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 56px; align-items: center; padding: 56px 0 72px; }
   h1 { font-family: "Playfair Display", Georgia, serif; font-weight: 400; font-size: clamp(48px, 8vw, 88px); line-height: 1; letter-spacing: -.02em; margin: 0 0 20px; }
   h1 em { font-style: italic; }
   .role { font-size: 20px; font-weight: 500; margin: 0 0 12px; }
@@ -47,7 +47,7 @@
   .loc { margin-left: 16px; color: var(--muted); font-size: 15px; }
 
   .photo { aspect-ratio: 4 / 5; border-radius: 8px; overflow: hidden; background: var(--surface); border: 1px solid var(--line); display: grid; place-items: center; position: relative; }
-  .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; display: block; }
   .photo .initials { font-family: "Playfair Display", Georgia, serif; font-size: 96px; color: var(--muted); }
 
   .skills { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 16px 0; display: flex; flex-wrap: wrap; justify-content: center; text-align: center; gap: 8px 28px; color: var(--muted); font-size: 15px; }
@@ -82,7 +82,7 @@
   @media (max-width: 760px) {
     body { font-size: 16px; }
     .hero { grid-template-columns: 1fr; gap: 32px; padding: 32px 0 48px; }
-    .photo { max-width: 320px; }
+    .photo { max-width: 220px; order: -1; }
     .grid, .two { grid-template-columns: 1fr; }
     .cliplist li { grid-template-columns: 1fr; gap: 2px; }
     .cliplist .d { text-align: left; }
@@ -109,6 +109,9 @@
         <p class="bio">I report on markets, business, and public policy in New York, and I like stories where the numbers explain the news. My work has appeared at NBC News, Forbes, and City &amp; State New York.</p>
         <a class="btn" href="#work">View my work</a><span class="loc">New York, NY</span>
       </div>
+      <div class="photo">
+        <img src="grace-thomas-headshot.jpg" alt="Grace Thomas" width="665" height="1000">
+      </div>
     </div>
 
     <div class="skills" aria-label="Skills">
@@ -127,7 +130,7 @@
         <a class="card locked" href="clips/nbc-homeownership-wealth/">
           <p class="outlet">NBC News, July 2026</p>
           <h3>Homeownership is losing its edge as America&#8217;s most reliable wealth builder</h3>
-          <p>Inflation has outpaced home values for a full year, and stocks now drive more household wealth than real estate.</p>
+          <p>Rising inflation and a bull market on Wall Street are challenging the long-held belief that homeownership is the surest path to building wealth.</p>
           <span class="go"><svg class="lock" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.6 0h4.8V5a2.4 2.4 0 1 0-4.8 0v2Z"/></svg> Password protected</span>
         </a>
         <a class="card locked" href="clips/nbc-whey-protein-cheese/">
@@ -180,7 +183,7 @@
         <a class="card locked" href="clips/forbes-billionaires-lost-trump/">
           <p class="outlet">Forbes, Mar. 2025</p>
           <h3>How much American billionaires have lost since Trump&#8217;s inauguration</h3>
-          <p>Tariff uncertainty and a falling market erased $415 billion from U.S. billionaire wealth in eight weeks.</p>
+          <p>Expectations were that billionaires would be the big winners in a Trump America 2.0. Instead, their fortunes have plummeted in the first eight weeks. Here are the biggest losers.</p>
           <span class="go"><svg class="lock" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.6 0h4.8V5a2.4 2.4 0 1 0-4.8 0v2Z"/></svg> Password protected</span>
         </a>
       </div>
