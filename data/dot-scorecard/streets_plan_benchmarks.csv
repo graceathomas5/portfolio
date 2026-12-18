@@ -1,0 +1,7 @@
+benchmark,unit,yearly_target,completed_2024,completed_2025
+Redesigned intersections,intersections,400,2688,1707
+Accessible pedestrian signals,intersections,500,855,716
+Transit signal priority,intersections,1000,766,769
+Protected bus lanes,miles,30,13.5,20.8
+Protected bike lanes,miles,50,29.3,18.2
+Bus stop upgrades,stops,500,0,18

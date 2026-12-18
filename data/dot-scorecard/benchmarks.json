@@ -1,0 +1,46 @@
+{
+ "rows": [
+  {
+   "benchmark": "Redesigned intersections",
+   "unit": "intersections",
+   "yearly_target": 400.0,
+   "completed_2024": 2688.0,
+   "completed_2025": 1707.0
+  },
+  {
+   "benchmark": "Accessible pedestrian signals",
+   "unit": "intersections",
+   "yearly_target": 500.0,
+   "completed_2024": 855.0,
+   "completed_2025": 716.0
+  },
+  {
+   "benchmark": "Transit signal priority",
+   "unit": "intersections",
+   "yearly_target": 1000.0,
+   "completed_2024": 766.0,
+   "completed_2025": 769.0
+  },
+  {
+   "benchmark": "Protected bus lanes",
+   "unit": "miles",
+   "yearly_target": 30.0,
+   "completed_2024": 13.5,
+   "completed_2025": 20.8
+  },
+  {
+   "benchmark": "Protected bike lanes",
+   "unit": "miles",
+   "yearly_target": 50.0,
+   "completed_2024": 29.3,
+   "completed_2025": 18.2
+  },
+  {
+   "benchmark": "Bus stop upgrades",
+   "unit": "stops",
+   "yearly_target": 500.0,
+   "completed_2024": 0.0,
+   "completed_2025": 18.0
+  }
+ ]
+}

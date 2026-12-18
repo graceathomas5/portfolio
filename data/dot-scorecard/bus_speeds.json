@@ -1,0 +1,568 @@
+{
+ "months": [
+  {
+   "month": "2023-01",
+   "mph": 7.8,
+   "boroughs": {
+    "Queens": 8.72,
+    "Manhattan": 6.22,
+    "Brooklyn": 7.04,
+    "Bronx": 7.18,
+    "Staten Island": 12.61
+   },
+   "yoy_pct": null
+  },
+  {
+   "month": "2023-02",
+   "mph": 7.78,
+   "boroughs": {
+    "Manhattan": 6.2,
+    "Queens": 8.72,
+    "Brooklyn": 7.02,
+    "Staten Island": 12.63,
+    "Bronx": 7.16
+   },
+   "yoy_pct": null
+  },
+  {
+   "month": "2023-03",
+   "mph": 7.71,
+   "boroughs": {
+    "Staten Island": 12.51,
+    "Bronx": 7.08,
+    "Manhattan": 6.15,
+    "Brooklyn": 6.94,
+    "Queens": 8.64
+   },
+   "yoy_pct": null
+  },
+  {
+   "month": "2023-04",
+   "mph": 7.77,
+   "boroughs": {
+    "Brooklyn": 7.07,
+    "Queens": 8.72,
+    "Manhattan": 6.1,
+    "Staten Island": 12.61,
+    "Bronx": 7.14
+   },
+   "yoy_pct": null
+  },
+  {
+   "month": "2023-05",
+   "mph": 7.6,
+   "boroughs": {
+    "Brooklyn": 6.87,
+    "Bronx": 6.95,
+    "Queens": 8.52,
+    "Manhattan": 6.0,
+    "Staten Island": 12.31
+   },
+   "yoy_pct": null
+  },
+  {
+   "month": "2023-06",
+   "mph": 7.69,
+   "boroughs": {
+    "Queens": 8.62,
+    "Brooklyn": 6.97,
+    "Manhattan": 6.07,
+    "Staten Island": 12.5,
+    "Bronx": 7.07
+   },
+   "yoy_pct": null
+  },
+  {
+   "month": "2023-07",
+   "mph": 7.74,
+   "boroughs": {
+    "Manhattan": 6.11,
+    "Staten Island": 12.64,
+    "Queens": 8.65,
+    "Bronx": 7.16,
+    "Brooklyn": 7.1
+   },
+   "yoy_pct": null
+  },
+  {
+   "month": "2023-08",
+   "mph": 7.81,
+   "boroughs": {
+    "Bronx": 7.22,
+    "Staten Island": 12.86,
+    "Manhattan": 6.18,
+    "Queens": 8.71,
+    "Brooklyn": 7.13
+   },
+   "yoy_pct": null
+  },
+  {
+   "month": "2023-09",
+   "mph": 7.49,
+   "boroughs": {
+    "Staten Island": 12.32,
+    "Brooklyn": 6.75,
+    "Bronx": 6.9,
+    "Queens": 8.36,
+    "Manhattan": 5.91
+   },
+   "yoy_pct": null
+  },
+  {
+   "month": "2023-10",
+   "mph": 7.53,
+   "boroughs": {
+    "Manhattan": 5.95,
+    "Bronx": 6.96,
+    "Brooklyn": 6.81,
+    "Staten Island": 12.34,
+    "Queens": 8.39
+   },
+   "yoy_pct": null
+  },
+  {
+   "month": "2023-11",
+   "mph": 7.57,
+   "boroughs": {
+    "Queens": 8.46,
+    "Manhattan": 5.98,
+    "Bronx": 7.0,
+    "Brooklyn": 6.85,
+    "Staten Island": 12.46
+   },
+   "yoy_pct": null
+  },
+  {
+   "month": "2023-12",
+   "mph": 7.65,
+   "boroughs": {
+    "Queens": 8.52,
+    "Bronx": 7.1,
+    "Brooklyn": 6.92,
+    "Staten Island": 12.53,
+    "Manhattan": 6.02
+   },
+   "yoy_pct": null
+  },
+  {
+   "month": "2024-01",
+   "mph": 7.73,
+   "boroughs": {
+    "Staten Island": 12.71,
+    "Bronx": 7.14,
+    "Brooklyn": 7.0,
+    "Queens": 8.63,
+    "Manhattan": 6.15
+   },
+   "yoy_pct": -0.9
+  },
+  {
+   "month": "2024-02",
+   "mph": 7.67,
+   "boroughs": {
+    "Brooklyn": 6.98,
+    "Manhattan": 6.09,
+    "Bronx": 7.05,
+    "Staten Island": 12.58,
+    "Queens": 8.56
+   },
+   "yoy_pct": -1.4
+  },
+  {
+   "month": "2024-03",
+   "mph": 7.6,
+   "boroughs": {
+    "Brooklyn": 6.86,
+    "Manhattan": 6.08,
+    "Staten Island": 12.5,
+    "Bronx": 7.0,
+    "Queens": 8.46
+   },
+   "yoy_pct": -1.4
+  },
+  {
+   "month": "2024-04",
+   "mph": 7.66,
+   "boroughs": {
+    "Bronx": 7.07,
+    "Queens": 8.54,
+    "Staten Island": 12.57,
+    "Brooklyn": 6.98,
+    "Manhattan": 6.04
+   },
+   "yoy_pct": -1.4
+  },
+  {
+   "month": "2024-05",
+   "mph": 7.45,
+   "boroughs": {
+    "Bronx": 6.84,
+    "Manhattan": 5.92,
+    "Queens": 8.3,
+    "Brooklyn": 6.73,
+    "Staten Island": 12.18
+   },
+   "yoy_pct": -2.0
+  },
+  {
+   "month": "2024-06",
+   "mph": 7.57,
+   "boroughs": {
+    "Manhattan": 6.01,
+    "Brooklyn": 6.86,
+    "Queens": 8.4,
+    "Staten Island": 12.37,
+    "Bronx": 6.96
+   },
+   "yoy_pct": -1.6
+  },
+  {
+   "month": "2024-07",
+   "mph": 7.7,
+   "boroughs": {
+    "Bronx": 7.13,
+    "Manhattan": 6.11,
+    "Queens": 8.53,
+    "Brooklyn": 7.02,
+    "Staten Island": 12.63
+   },
+   "yoy_pct": -0.5
+  },
+  {
+   "month": "2024-08",
+   "mph": 7.72,
+   "boroughs": {
+    "Queens": 8.55,
+    "Bronx": 7.14,
+    "Manhattan": 6.15,
+    "Brooklyn": 7.04,
+    "Staten Island": 12.72
+   },
+   "yoy_pct": -1.2
+  },
+  {
+   "month": "2024-09",
+   "mph": 7.42,
+   "boroughs": {
+    "Queens": 8.21,
+    "Manhattan": 5.9,
+    "Staten Island": 12.09,
+    "Bronx": 6.85,
+    "Brooklyn": 6.74
+   },
+   "yoy_pct": -0.9
+  },
+  {
+   "month": "2024-10",
+   "mph": 7.54,
+   "boroughs": {
+    "Staten Island": 12.18,
+    "Bronx": 6.96,
+    "Queens": 8.36,
+    "Manhattan": 5.96,
+    "Brooklyn": 6.9
+   },
+   "yoy_pct": 0.1
+  },
+  {
+   "month": "2024-11",
+   "mph": 7.53,
+   "boroughs": {
+    "Brooklyn": 6.84,
+    "Queens": 8.32,
+    "Manhattan": 6.01,
+    "Bronx": 6.95,
+    "Staten Island": 12.22
+   },
+   "yoy_pct": -0.5
+  },
+  {
+   "month": "2024-12",
+   "mph": 7.63,
+   "boroughs": {
+    "Brooklyn": 6.91,
+    "Staten Island": 12.4,
+    "Manhattan": 6.04,
+    "Bronx": 7.08,
+    "Queens": 8.39
+   },
+   "yoy_pct": -0.3
+  },
+  {
+   "month": "2025-01",
+   "mph": 7.77,
+   "boroughs": {
+    "Brooklyn": 7.04,
+    "Queens": 8.6,
+    "Staten Island": 12.58,
+    "Bronx": 7.22,
+    "Manhattan": 6.21
+   },
+   "yoy_pct": 0.5
+  },
+  {
+   "month": "2025-02",
+   "mph": 7.72,
+   "boroughs": {
+    "Manhattan": 6.09,
+    "Queens": 8.52,
+    "Staten Island": 12.46,
+    "Brooklyn": 6.96,
+    "Bronx": 7.09
+   },
+   "yoy_pct": 0.7
+  },
+  {
+   "month": "2025-03",
+   "mph": 7.67,
+   "boroughs": {
+    "Brooklyn": 6.94,
+    "Staten Island": 12.28,
+    "Bronx": 7.06,
+    "Queens": 8.5,
+    "Manhattan": 6.16
+   },
+   "yoy_pct": 0.9
+  },
+  {
+   "month": "2025-04",
+   "mph": 7.66,
+   "boroughs": {
+    "Manhattan": 6.1,
+    "Brooklyn": 6.97,
+    "Bronx": 7.06,
+    "Staten Island": 12.34,
+    "Queens": 8.51
+   },
+   "yoy_pct": 0.0
+  },
+  {
+   "month": "2025-05",
+   "mph": 7.53,
+   "boroughs": {
+    "Manhattan": 5.99,
+    "Queens": 8.38,
+    "Brooklyn": 6.84,
+    "Bronx": 6.9,
+    "Staten Island": 12.13
+   },
+   "yoy_pct": 1.1
+  },
+  {
+   "month": "2025-06",
+   "mph": 7.61,
+   "boroughs": {
+    "Bronx": 6.97,
+    "Manhattan": 6.07,
+    "Brooklyn": 6.94,
+    "Queens": 8.47,
+    "Staten Island": 12.32
+   },
+   "yoy_pct": 0.5
+  },
+  {
+   "month": "2025-07",
+   "mph": 7.76,
+   "boroughs": {
+    "Manhattan": 6.15,
+    "Queens": 8.62,
+    "Bronx": 7.12,
+    "Brooklyn": 7.09,
+    "Staten Island": 12.5
+   },
+   "yoy_pct": 0.8
+  },
+  {
+   "month": "2025-08",
+   "mph": 7.85,
+   "boroughs": {
+    "Queens": 8.74,
+    "Manhattan": 6.24,
+    "Staten Island": 12.57,
+    "Brooklyn": 7.1,
+    "Bronx": 7.2
+   },
+   "yoy_pct": 1.7
+  },
+  {
+   "month": "2025-09",
+   "mph": 7.59,
+   "boroughs": {
+    "Manhattan": 6.01,
+    "Staten Island": 12.07,
+    "Queens": 8.44,
+    "Bronx": 6.95,
+    "Brooklyn": 6.81
+   },
+   "yoy_pct": 2.3
+  },
+  {
+   "month": "2025-10",
+   "mph": 7.65,
+   "boroughs": {
+    "Bronx": 6.99,
+    "Queens": 8.53,
+    "Brooklyn": 6.91,
+    "Manhattan": 6.06,
+    "Staten Island": 12.12
+   },
+   "yoy_pct": 1.5
+  },
+  {
+   "month": "2025-11",
+   "mph": 7.67,
+   "boroughs": {
+    "Manhattan": 6.09,
+    "Queens": 8.57,
+    "Brooklyn": 6.88,
+    "Staten Island": 12.19,
+    "Bronx": 7.03
+   },
+   "yoy_pct": 1.9
+  },
+  {
+   "month": "2025-12",
+   "mph": 7.71,
+   "boroughs": {
+    "Queens": 8.57,
+    "Staten Island": 12.25,
+    "Bronx": 7.06,
+    "Manhattan": 6.11,
+    "Brooklyn": 6.91
+   },
+   "yoy_pct": 1.0
+  },
+  {
+   "month": "2026-01",
+   "mph": 7.81,
+   "boroughs": {
+    "Queens": 8.72,
+    "Bronx": 7.11,
+    "Staten Island": 12.38,
+    "Brooklyn": 7.0,
+    "Manhattan": 6.25
+   },
+   "yoy_pct": 0.5
+  },
+  {
+   "month": "2026-02",
+   "mph": 7.43,
+   "boroughs": {
+    "Bronx": 6.79,
+    "Queens": 8.27,
+    "Staten Island": 11.83,
+    "Brooklyn": 6.47,
+    "Manhattan": 5.99
+   },
+   "yoy_pct": -3.8
+  },
+  {
+   "month": "2026-03",
+   "mph": 7.74,
+   "boroughs": {
+    "Brooklyn": 6.93,
+    "Queens": 8.62,
+    "Manhattan": 6.21,
+    "Bronx": 7.02,
+    "Staten Island": 12.21
+   },
+   "yoy_pct": 0.9
+  },
+  {
+   "month": "2026-04",
+   "mph": 7.78,
+   "boroughs": {
+    "Brooklyn": 7.02,
+    "Manhattan": 6.15,
+    "Bronx": 7.07,
+    "Staten Island": 12.29,
+    "Queens": 8.7
+   },
+   "yoy_pct": 1.6
+  },
+  {
+   "month": "2026-05",
+   "mph": 7.63,
+   "boroughs": {
+    "Staten Island": 12.0,
+    "Manhattan": 6.04,
+    "Brooklyn": 6.83,
+    "Queens": 8.55,
+    "Bronx": 6.91
+   },
+   "yoy_pct": 1.3
+  },
+  {
+   "month": "2026-06",
+   "mph": 7.67,
+   "boroughs": {
+    "Queens": 8.62,
+    "Manhattan": 6.09,
+    "Bronx": 6.96,
+    "Staten Island": 12.07,
+    "Brooklyn": 6.85
+   },
+   "yoy_pct": 0.8
+  },
+  {
+   "month": "2026-07",
+   "mph": 7.85,
+   "boroughs": {
+    "Brooklyn": 7.07,
+    "Bronx": 7.17,
+    "Manhattan": 6.19,
+    "Staten Island": 12.42,
+    "Queens": 8.79
+   },
+   "yoy_pct": 1.2
+  },
+  {
+   "month": "2026-08",
+   "mph": 7.89,
+   "boroughs": {
+    "Bronx": 7.2,
+    "Staten Island": 12.55,
+    "Manhattan": 6.24,
+    "Brooklyn": 7.08,
+    "Queens": 8.84
+   },
+   "yoy_pct": 0.5
+  },
+  {
+   "month": "2026-09",
+   "mph": 7.63,
+   "boroughs": {
+    "Queens": 8.56,
+    "Brooklyn": 6.8,
+    "Bronx": 6.92,
+    "Manhattan": 5.97,
+    "Staten Island": 12.06
+   },
+   "yoy_pct": 0.5
+  },
+  {
+   "month": "2026-10",
+   "mph": 7.6,
+   "boroughs": {
+    "Bronx": 6.87,
+    "Staten Island": 11.95,
+    "Brooklyn": 6.79,
+    "Queens": 8.57,
+    "Manhattan": 6.0
+   },
+   "yoy_pct": -0.7
+  },
+  {
+   "month": "2026-11",
+   "mph": 7.72,
+   "boroughs": {
+    "Brooklyn": 6.89,
+    "Manhattan": 6.11,
+    "Bronx": 6.99,
+    "Staten Island": 12.15,
+    "Queens": 8.71
+   },
+   "yoy_pct": 0.7
+  }
+ ]
+}
