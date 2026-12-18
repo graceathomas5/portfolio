@@ -63,6 +63,8 @@
   .caveat .lock { flex: none; position: relative; top: 1px; }
   .card .go { display: inline-flex; align-items: center; gap: 6px; }
   .card.locked .go { color: var(--muted); }
+  .card.featured { border-color: var(--ink); }
+  .card .pin { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--surface); background: var(--ink); border-radius: 3px; padding: 2px 7px; margin-right: 8px; vertical-align: 1px; }
   .cliplist { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
   .cliplist li { display: grid; grid-template-columns: 170px 1fr 130px; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
   .cliplist .o { color: var(--muted); font-size: 15px; }
@@ -113,6 +115,18 @@
       <h2 id="work-h">Featured work</h2>
       <p class="caveat"><svg class="lock" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.6 0h4.8V5a2.4 2.4 0 1 0-4.8 0v2Z"/></svg><span>Some of the following clips are password protected as they include additional data elements not published by the original outlet. Please <a href="mailto:grace.al.thomas@gmail.com">reach out to Grace</a> for the password.</span></p>
       <div class="grid">
+        <a class="card locked featured" href="clips/cityandstate-dot-bus-lanes/">
+          <p class="outlet"><span class="pin">Featured</span>City &amp; State New York, Mar. 2026 &middot; Live data</p>
+          <h3>After years of missed transport targets, the NYC DOT says it&#8217;s reworking bus lane goals</h3>
+          <p>New Commissioner Mike Flynn said the Mamdani administration would focus on bus speeds and safety, not just more bus lane miles. This version adds a live scorecard tracking both.</p>
+          <span class="go"><svg class="lock" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.6 0h4.8V5a2.4 2.4 0 1 0-4.8 0v2Z"/></svg> Password protected</span>
+        </a>
+        <a class="card locked featured" href="clips/nbc-homeownership-wealth/">
+          <p class="outlet"><span class="pin">Featured</span>NBC News, July 2026</p>
+          <h3>Homeownership is losing its edge as America&#8217;s most reliable wealth builder</h3>
+          <p>Rising inflation and a bull market on Wall Street are challenging the long-held belief that homeownership is the surest path to building wealth.</p>
+          <span class="go"><svg class="lock" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.6 0h4.8V5a2.4 2.4 0 1 0-4.8 0v2Z"/></svg> Password protected</span>
+        </a>
         <a class="card" href="https://tsijournal.com/2026/12/07/vertiv-built-its-business-inside-the-data-center-now-its-buying-its-way-outside/">
           <p class="outlet">Times Square Investment Journal, Dec. 2026</p>
           <h3>Vertiv built its business inside the data center. Now it&#8217;s buying its way outside.</h3>
@@ -128,12 +142,6 @@
         <a class="card locked" href="clips/nbc-economy-makeup-movies/">
           <p class="outlet">NBC News, Aug. 2026</p>
           <h3>Americans fight economic gloom with makeup and movie tickets</h3>
-          <span class="go"><svg class="lock" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.6 0h4.8V5a2.4 2.4 0 1 0-4.8 0v2Z"/></svg> Password protected</span>
-        </a>
-        <a class="card locked" href="clips/nbc-homeownership-wealth/">
-          <p class="outlet">NBC News, July 2026</p>
-          <h3>Homeownership is losing its edge as America&#8217;s most reliable wealth builder</h3>
-          <p>Rising inflation and a bull market on Wall Street are challenging the long-held belief that homeownership is the surest path to building wealth.</p>
           <span class="go"><svg class="lock" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.6 0h4.8V5a2.4 2.4 0 1 0-4.8 0v2Z"/></svg> Password protected</span>
         </a>
         <a class="card locked" href="clips/nbc-whey-protein-cheese/">
