@@ -62,6 +62,20 @@ def write_json(name, obj):
     print(f"wrote data/dot-scorecard/{name}")
 
 
+def write_csv(name, header, rows):
+    """Same numbers as the JSON, as a plain table. Datawrapper charts link to these files."""
+    with open(os.path.join(OUT, name), "w", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(header)
+        w.writerows(rows)
+    print(f"wrote data/dot-scorecard/{name}")
+
+
+AP_MONTHS = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."]
+FULL_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September",
+               "October", "November", "December"]
+
+
 # ---------------------------------------------------------------- 1. Bus speeds
 def bus_speeds():
     """
@@ -90,7 +104,15 @@ def bus_speeds():
         x["yoy_pct"] = round((x["mph"] / prev["mph"] - 1) * 100, 1) if prev else None
 
     write_json("bus_speeds_all.json", {"months": months})
+    write_csv("bus_speeds.csv", ["Month", "Miles per hour"], [[x["month"], x["mph"]] for x in months])
     latest = months[-1]
+    yoy = latest["yoy_pct"]
+    change = "the same as" if yoy == 0 else f"{'up' if yoy > 0 else 'down'} {abs(yoy)}% from"
+    write_json("bus_speeds_text.json", {
+        "title": f"NYC buses averaged {latest['mph']:.1f} mph in {FULL_MONTHS[int(latest['month'][5:]) - 1]}"
+                 f" {latest['month'][:4]}, {change} a year earlier",
+        "describe": {"intro": "Average weekday speed by month, all bus service including express, in miles per hour"},
+    })
     print(f"  latest month {latest['month']}: {latest['mph']} mph ({latest['yoy_pct']}% vs. a year earlier)")
 
 
@@ -117,6 +139,18 @@ def traffic_deaths():
         row["other"] = row["total"] - row["pedestrians"] - row["cyclists"] - row["motorists"]
         years.append(row)
     write_json("traffic_deaths.json", {"through": latest, "years": years})
+    write_csv("traffic_deaths.csv",
+              ["Year", "People killed", "Pedestrians", "Cyclists", "Motorists", "Not classified"],
+              [[x["year"], x["total"], x["pedestrians"], x["cyclists"], x["motorists"], x["other"]] for x in years])
+    # Datawrapper reads this file too, so the chart's title and description stay current.
+    this, last = years[-1], years[-2]
+    diff = this["total"] - last["total"]
+    change = "the same as" if diff == 0 else f"{abs(diff)} {'fewer' if diff < 0 else 'more'} than"
+    day = f"{AP_MONTHS[int(latest[5:7]) - 1]} {int(latest[8:10])}"
+    write_json("traffic_deaths_text.json", {
+        "title": f"{this['total']} people were killed in NYC crashes through {day}, {change} at this point in {last['year']}",
+        "describe": {"intro": f"People killed in traffic crashes, Jan. 1 to {day} of each year"},
+    })
     print(f"  through {latest}: {years[-1]['total']} deaths vs. {years[-2]['total']} at the same point last year")
 
 
