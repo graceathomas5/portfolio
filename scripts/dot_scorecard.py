@@ -12,12 +12,15 @@ Uses only Python's standard library, so it runs anywhere (including GitHub Actio
 Both open-data portals run on Socrata, which accepts SQL-like queries ("SoQL") in the URL, so the
 portal does the adding up and we download a few hundred rows instead of millions.
 
-Run it with:  python3 scripts/update_data.py
+Run it with:  python3 scripts/dot_scorecard.py
 """
 
 import csv
+import http.client
 import json
 import os
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import date, datetime, timezone
@@ -30,14 +33,27 @@ OUT = DATA  # JSON lands next to the CSV; GitHub Pages serves it at /portfolio/d
 APP_TOKEN = os.environ.get("SOCRATA_APP_TOKEN", "")
 
 
+TRIES = 4  # the portals sometimes time out; wait 10, 20, then 40 seconds between tries
+
+
 def soql(domain, dataset, params):
-    """Run one SoQL query and return the rows as a list of dicts."""
+    """Run one SoQL query and return the rows as a list of dicts. Retries temporary failures."""
     url = f"https://{domain}/resource/{dataset}.json?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"User-Agent": "nyc-streets-scorecard"})
     if APP_TOKEN:
         req.add_header("X-App-Token", APP_TOKEN)
-    with urllib.request.urlopen(req, timeout=120) as r:
-        return json.load(r)
+    for attempt in range(1, TRIES + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                return json.load(r)
+        except (OSError, http.client.HTTPException, json.JSONDecodeError) as e:
+            # A 4xx error means the query itself is wrong, so trying again won't help (429 = "slow down").
+            bad_query = isinstance(e, urllib.error.HTTPError) and e.code < 500 and e.code != 429
+            if bad_query or attempt == TRIES:
+                raise
+            wait = 10 * 2 ** (attempt - 1)
+            print(f"  {dataset}: {e!r}; trying again in {wait} seconds ({attempt} of {TRIES} tries used)")
+            time.sleep(wait)
 
 
 def write_json(name, obj):
