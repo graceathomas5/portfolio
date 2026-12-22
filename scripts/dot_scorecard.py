@@ -65,35 +65,23 @@ def write_json(name, obj):
 # ---------------------------------------------------------------- 1. Bus speeds
 def bus_speeds():
     """
-    Average weekday bus speed by month, citywide and by borough.
+    Average weekday bus speed by month, citywide.
 
     Choices:
       - Weekdays only (day_type = 1). Weekend traffic is different and would muddy the trend.
-      - Local, Limited and Select Bus Service only. Express buses spend much of their trip on
-        highways, which would make speeds look faster than what most riders get.
+      - Every kind of bus: Local, Limited, Select Bus Service and Express. Express buses spend much
+        of their trip on highways, so including them raises the average.
       - Speed = total miles / total hours, so a busy route counts more than a quiet one.
         (Averaging each route's average speed would weight every route the same.)
     """
     rows = soql("data.ny.gov", "cudb-vcni", {
-        "$select": "month, borough, sum(total_mileage) as miles, sum(total_operating_time) as hours",
-        "$where": "day_type = '1' AND trip_type != 'EXP' AND month >= '2023-01-01'",
-        "$group": "month, borough",
+        "$select": "month, sum(total_mileage) as miles, sum(total_operating_time) as hours",
+        "$where": "day_type = '1' AND month >= '2023-01-01'",
+        "$group": "month",
         "$order": "month",
         "$limit": 5000,
     })
-    by_month = {}
-    for r in rows:
-        m = r["month"][:7]
-        d = by_month.setdefault(m, {"month": m, "miles": 0.0, "hours": 0.0, "boroughs": {}})
-        miles, hours = float(r["miles"]), float(r["hours"])
-        d["miles"] += miles
-        d["hours"] += hours
-        d["boroughs"][r["borough"]] = round(miles / hours, 2)
-
-    months = []
-    for m in sorted(by_month):
-        d = by_month[m]
-        months.append({"month": m, "mph": round(d["miles"] / d["hours"], 2), "boroughs": d["boroughs"]})
+    months = [{"month": r["month"][:7], "mph": round(float(r["miles"]) / float(r["hours"]), 2)} for r in rows]
 
     # Compare each month with the same month a year earlier (speeds are seasonal).
     lookup = {x["month"]: x for x in months}
@@ -101,7 +89,7 @@ def bus_speeds():
         prev = lookup.get(f"{int(x['month'][:4]) - 1}{x['month'][4:]}")
         x["yoy_pct"] = round((x["mph"] / prev["mph"] - 1) * 100, 1) if prev else None
 
-    write_json("bus_speeds.json", {"months": months})
+    write_json("bus_speeds_all.json", {"months": months})
     latest = months[-1]
     print(f"  latest month {latest['month']}: {latest['mph']} mph ({latest['yoy_pct']}% vs. a year earlier)")
 
