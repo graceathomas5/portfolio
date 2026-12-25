@@ -1,5 +1,5 @@
 {
- "through": "2026-12-21",
+ "through": "2026-12-22",
  "years": [
   {
    "year": 2019,
@@ -27,16 +27,16 @@
   },
   {
    "year": 2022,
-   "total": 278,
-   "pedestrians": 130,
+   "total": 279,
+   "pedestrians": 131,
    "cyclists": 18,
    "motorists": 110,
    "other": 20
   },
   {
    "year": 2023,
-   "total": 270,
-   "pedestrians": 102,
+   "total": 271,
+   "pedestrians": 103,
    "cyclists": 29,
    "motorists": 120,
    "other": 19
@@ -51,8 +51,8 @@
   },
   {
    "year": 2025,
-   "total": 226,
-   "pedestrians": 116,
+   "total": 227,
+   "pedestrians": 117,
    "cyclists": 10,
    "motorists": 67,
    "other": 33
