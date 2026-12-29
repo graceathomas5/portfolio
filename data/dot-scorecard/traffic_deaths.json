@@ -1,36 +1,36 @@
 {
- "through": "2026-12-25",
+ "through": "2026-12-26",
  "years": [
   {
    "year": 2019,
-   "total": 241,
-   "pedestrians": 128,
+   "total": 242,
+   "pedestrians": 129,
    "cyclists": 31,
    "motorists": 82,
    "other": 0
   },
   {
    "year": 2020,
-   "total": 265,
+   "total": 267,
    "pedestrians": 101,
    "cyclists": 29,
-   "motorists": 135,
+   "motorists": 137,
    "other": 0
   },
   {
    "year": 2021,
-   "total": 294,
-   "pedestrians": 131,
+   "total": 295,
+   "pedestrians": 132,
    "cyclists": 19,
    "motorists": 132,
    "other": 12
   },
   {
    "year": 2022,
-   "total": 279,
+   "total": 280,
    "pedestrians": 131,
    "cyclists": 18,
-   "motorists": 110,
+   "motorists": 111,
    "other": 20
   },
   {
