@@ -1,10 +1,10 @@
 {
- "through": "2026-12-27",
+ "through": "2026-12-28",
  "years": [
   {
    "year": 2019,
-   "total": 242,
-   "pedestrians": 129,
+   "total": 243,
+   "pedestrians": 130,
    "cyclists": 31,
    "motorists": 82,
    "other": 0
@@ -27,24 +27,24 @@
   },
   {
    "year": 2022,
-   "total": 280,
-   "pedestrians": 131,
-   "cyclists": 18,
-   "motorists": 111,
+   "total": 284,
+   "pedestrians": 132,
+   "cyclists": 19,
+   "motorists": 113,
    "other": 20
   },
   {
    "year": 2023,
-   "total": 275,
-   "pedestrians": 104,
-   "cyclists": 29,
+   "total": 277,
+   "pedestrians": 105,
+   "cyclists": 30,
    "motorists": 123,
    "other": 19
   },
   {
    "year": 2024,
-   "total": 265,
-   "pedestrians": 122,
+   "total": 266,
+   "pedestrians": 123,
    "cyclists": 22,
    "motorists": 110,
    "other": 11
@@ -59,11 +59,11 @@
   },
   {
    "year": 2026,
-   "total": 218,
-   "pedestrians": 94,
-   "cyclists": 6,
-   "motorists": 81,
-   "other": 37
+   "total": 220,
+   "pedestrians": 95,
+   "cyclists": 5,
+   "motorists": 78,
+   "other": 42
   }
  ]
 }
